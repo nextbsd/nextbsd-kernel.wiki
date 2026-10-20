@@ -17,6 +17,13 @@ written so the *reason* a piece of code exists is not re-learned from scratch.
   the actual root cause, the fix, and the build+boot gates that must pass before
   it ships. Fixes [nextbsd/nextbsd#530](https://github.com/nextbsd/nextbsd/issues/530).
 
+## Plans
+
+- **[Mach & MIG core: Stage 2 and epic completion plan](Mach-Stage-2-Plan)**:
+  the order of work for every open ticket in epic
+  [nextbsd/nextbsd#434](https://github.com/nextbsd/nextbsd/issues/434). Covers the waves,
+  the cross-repo rule, and the defaults adopted.
+
 ## Reference in the repo
 
 - [`config/NEXTBSD`](https://github.com/nextbsd/nextbsd-kernel/blob/main/config/NEXTBSD)
