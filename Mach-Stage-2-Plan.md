@@ -11,6 +11,12 @@ Background: [namespace-separation plan](https://pkgdemon.github.io/nextbsd-mach-
 [MIG restoration plan](https://pkgdemon.github.io/nextbsd-mach-mig-restoration-plan.html),
 umbrella [#145](https://github.com/nextbsd/nextbsd-kernel/issues/145).
 
+## Status (2026-10-20)
+
+- **Wave 1 is done.** #270, #271, #272, #273 and #274 are merged, closing #166, #169, #129, nextbsd#66, #266 and #153.
+- **Wave 2 is done.** #275, #276, #277 and #278 are merged, closing #151, #150, #149, #155, #152 and #265. The umbrella #145 is closed.
+- **Remaining:** Wave 3 (userland#84, then #93) and the follow-ups #267, #268, #269 and userland#330.
+
 ## Ground rules (maintainer decision, 2026-10-20)
 
 1. **The only acceptance gate is that existing CI passes as-is** in the repo the change lands
