@@ -17,6 +17,11 @@ written so the *reason* a piece of code exists is not re-learned from scratch.
   the actual root cause, the fix, and the build+boot gates that must pass before
   it ships. Fixes [nextbsd/nextbsd#530](https://github.com/nextbsd/nextbsd/issues/530).
 
+- **[Darwin kernel events (`PF_SYSTEM` / `KEV_*`)](Kernel-Event-Socket-PF_SYSTEM)**: viability
+  study for supporting Darwin's kernel-event socket natively. Covers the kernel design, how events
+  map onto FreeBSD hooks, what the userland gains, the address-family decision and a phased plan.
+  Prompted by [nextbsd-userland#257](https://github.com/nextbsd/nextbsd-userland/issues/257).
+
 ## Plans
 
 - **[Mach & MIG core: Stage 2 and epic completion plan](Mach-Stage-2-Plan)**:
