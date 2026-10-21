@@ -283,6 +283,10 @@ Keep the `PF_ROUTE` fallbacks at least until a release ships kernel and userland
 
 ## Related
 
+- **Execution plan and tickets:** [E4 Darwin kernel events plan](https://github.com/nextbsd/nextbsd-userland/wiki/E4-Darwin-Kernel-Events-Plan)
+  (epic [#437](https://github.com/nextbsd/nextbsd/issues/437)). It supersedes the phasing in section 7 and adopts the
+  kernel-owned ABI headers and a mandatory mDNSResponder move to the Darwin path.
+
 - [E2 Boot, init & console plan](https://github.com/nextbsd/nextbsd-userland/wiki/E2-Boot-Init-Console-Plan)
   (the #257 stopgap).
 - [Mach & MIG core: Stage 2 plan](Mach-Stage-2-Plan). Kernel events are separate from Mach: on
