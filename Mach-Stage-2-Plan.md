@@ -11,14 +11,17 @@ Background: [namespace-separation plan](https://pkgdemon.github.io/nextbsd-mach-
 [MIG restoration plan](https://pkgdemon.github.io/nextbsd-mach-mig-restoration-plan.html),
 umbrella [#145](https://github.com/nextbsd/nextbsd-kernel/issues/145).
 
-## Status (2026-10-20)
+## Status: complete (2026-10-21)
 
-- **Wave 1 is done.** #270, #271, #272, #273 and #274 are merged, closing #166, #169, #129, nextbsd#66, #266 and #153.
-- **Wave 2 is done.** #275, #276, #277 and #278 are merged, closing #151, #150, #149, #155, #152 and #265. The umbrella #145 is closed.
-- **Follow-ups are done.** #280, #279, #281 and userland#331 are merged, closing #267, #268, #269 and userland#330.
-- **Wave 3 round 1 is done.** userland#332 (#84 Phase A) and kernel #282, #283, #284, #285 and #287 are merged. #286 and #288 have been rebased onto main and are open.
-- **Wave 3 round 2 is in progress:** the userland MIG clients for `task`, `host_priv` and `mach_host`, and the #93 groups 1, 3 and 6 wrappers.
-- **Remaining:** round 3 (#93 groups 2, 4 and 5 in userland, after #286 and #288) and round 4 (#84 Phase C, deleting the old kernel traps).
+**Epic [nextbsd#434](https://github.com/nextbsd/nextbsd/issues/434) is closed.** Every ticket on this page is closed.
+
+- **Wave 1:** #270–#274.
+- **Wave 2:** #275–#278. The umbrella #145 is closed.
+- **Follow-ups:** #279, #280, #281 and userland#331.
+- **Wave 3:**
+  - **Kernel:** #282–#288.
+  - **Userland:** #332, #333 and #334.
+  - **Kernel cleanup:** #290 deleted the three non-Apple special-port traps. userland#84 and #93 are closed.
 
 ## Ground rules (maintainer decision, 2026-10-20)
 
@@ -151,4 +154,4 @@ names wrongly, and CI would fail
 
 - [#156](https://github.com/nextbsd/nextbsd-kernel/issues/156), the test harness (rule 3).
 
-_Last updated 2026-10-20._
+_Last updated 2026-10-21._
