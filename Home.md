@@ -1,3 +1,5 @@
+> These are developer notes. To use NextBSD, see the [documentation](https://www.nextbsd.org/documentation/).
+
 # nextbsd-kernel wiki
 
 Engineering design notes for the NextBSD kernel.
